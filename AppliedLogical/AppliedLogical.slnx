@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Factorization/Factorization.csproj" Id="f9265463-e43f-4832-8830-290c4677a3cc" />
+  <Project Path="Shared/Shared.csproj" Id="6e424256-c016-414b-b553-36c961b9e200" />
   <Project Path="SquareMatriz/SquareMatriz.csproj" Id="c1ce7786-a46a-4f14-afd5-09700887a300" />
 </Solution>

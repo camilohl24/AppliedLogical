@@ -1,9 +1,9 @@
-﻿
+﻿using Shared;
+var answer = string.Empty;
 do
 {
-    Console.Write("Ingrese el orden de la matriz: ");
 
-    int N = int.Parse(Console.ReadLine());
+    int N = ConsoleExtension.GetInt("Ingrese el orden de la matriz: ");
 
     int[,] matriz = new int[N, N];
     int summation = 0;
@@ -42,5 +42,6 @@ do
     Console.WriteLine($"La sumatoria es...:{summation,13}");
     Console.WriteLine($"El valor maximo es:{largerNumber,13}");
     Console.WriteLine($"El valor minimo es:{smallerNumber,13}\n");
-    
-} while (true);
+    answer = ConsoleExtension.GetValidOptions("Desea continuar? (S/N): ", new List<String> { "S", "N" });
+
+} while (answer.ToUpper() == "S");
